@@ -1,3 +1,4 @@
 Hello Git
 Today I Learned Git.
 learning git whit chatgpt
+Today I learning git for two
